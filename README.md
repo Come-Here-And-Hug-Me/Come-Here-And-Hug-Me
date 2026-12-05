@@ -79,7 +79,8 @@ ID Discord :@evenight_tenku
 
 • and several other fandoms, etc.
 
-<img width="2520" height="2447" alt="Không Có Tiêu Đề304_Đã khôi phục_20261106184138" src="https://github.com/user-attachments/assets/be81f61e-904e-425f-a257-81bf768583d5" />
+<img width="2520" height="2447" alt="Không Có Tiêu Đề304_Đã khôi phục_20261115100539" src="https://github.com/user-attachments/assets/7d0145da-7262-41d2-addd-e82f2f9c6350" />
+
 
 
 --------------------------------------
@@ -94,6 +95,11 @@ ID Discord :@evenight_tenku
 
 -Minecraft oc:
 <img width="2048" height="2048" alt="Không Có Tiêu Đề256_20260828232843" src="https://github.com/user-attachments/assets/2d707372-69a9-4870-a077-378d667fe9f4" />
+
+-Sky oc:
+<img width="1689" height="2048" alt="Không Có Tiêu Đề316_20261202153758" src="https://github.com/user-attachments/assets/eeb51a7f-2d01-4d02-85c9-29833073f2e0" />
+
+
 
 
 ...
