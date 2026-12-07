@@ -89,8 +89,8 @@ _______________________________________
 
 <img width="657" height="811" alt="Không Có Tiêu Đề218_20260731003357" src="https://github.com/user-attachments/assets/f959d795-71ea-4043-bc10-d46a74608e7e" />
 
+<img width="1332" height="758" alt="Không Có Tiêu Đề250_20260824142331" src="https://github.com/user-attachments/assets/20f767c9-337b-4edb-99f6-e3539bbb3aa9" />
 
-<img width="631" height="593" alt="IMG_20260829_113325" src="https://github.com/user-attachments/assets/9dc8824c-5388-40d5-a776-1b7734057473" />
 
 <img width="1080" height="1076" alt="Không Có Tiêu Đề199_20261116193652" src="https://github.com/user-attachments/assets/bd83aeb3-d5cf-4998-a9e6-b3fb8972ddfd" />
 
@@ -105,6 +105,9 @@ _______________________________________
 <img width="1614" height="1165" alt="Không Có Tiêu Đề261_Đã khôi phục2_20260831230915" src="https://github.com/user-attachments/assets/386b1d72-649f-469d-9f93-f2bd63880681" />
 
 -etc . .
+
+<img width="2048" height="2048" alt="FB_IMG_1793443489242" src="https://github.com/user-attachments/assets/fc418a25-06cb-4cb8-890a-566b8daedf29" />
+
 
 "More to be added soon, tysm for checking this out!!"
 
