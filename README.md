@@ -47,7 +47,7 @@ _______________________________________
 
 - Unstable Universe SMP
 
-• Block tales
+- Block tales
 
 - Minecraft YouTube "MCYT"
 
@@ -79,6 +79,41 @@ _______________________________________
 • Some of my Mascots & Sonas:
 
 <img width="2048" height="2048" alt="Không Có Tiêu Đề256_20261207223101" src="https://github.com/user-attachments/assets/7988f55f-5ced-49f6-af18-e1c6e0a3e639" />
+
+•
+
+<img width="1689" height="2048" alt="Không Có Tiêu Đề316_20261202153758" src="https://github.com/user-attachments/assets/6c3f3814-a2ea-4349-85e1-6b9473936f18" />
+
+
+• Some of my art:
+
+<img width="657" height="811" alt="Không Có Tiêu Đề218_20260731003357" src="https://github.com/user-attachments/assets/f959d795-71ea-4043-bc10-d46a74608e7e" />
+
+
+<img width="631" height="593" alt="IMG_20260829_113325" src="https://github.com/user-attachments/assets/9dc8824c-5388-40d5-a776-1b7734057473" />
+
+<img width="1080" height="1076" alt="Không Có Tiêu Đề199_20261116193652" src="https://github.com/user-attachments/assets/bd83aeb3-d5cf-4998-a9e6-b3fb8972ddfd" />
+
+<img width="913" height="764" alt="Không Có Tiêu Đề199_20261116194019" src="https://github.com/user-attachments/assets/57fc0cc8-7c1a-4b73-80ad-144d8325ac41" />
+
+<img width="736" height="516" alt="Không Có Tiêu Đề158_20260608030611" src="https://github.com/user-attachments/assets/4672d4cc-1536-4016-a7fc-9a41f1ead1dd" />
+
+<img width="580" height="631" alt="Không Có Tiêu Đề146_20260608015623" src="https://github.com/user-attachments/assets/e7da1cd1-0c0f-4e28-ad0e-513f78ea7ee2" />
+
+<img width="1088" height="2048" alt="Không Có Tiêu Đề204_20260719013931" src="https://github.com/user-attachments/assets/fe1d16e0-b0af-423a-82b4-1537f535c32c" />
+
+<img width="1614" height="1165" alt="Không Có Tiêu Đề261_Đã khôi phục2_20260831230915" src="https://github.com/user-attachments/assets/386b1d72-649f-469d-9f93-f2bd63880681" />
+
+-etc . .
+
+"More to be added soon, tysm for checking this out!!"
+
+<img width="736" height="736" alt="FB_IMG_1796377042577" src="https://github.com/user-attachments/assets/ffb0d0af-7272-4b0e-a35f-6f39109c3bd3" />
+
+
+
+
+
 
 
 
