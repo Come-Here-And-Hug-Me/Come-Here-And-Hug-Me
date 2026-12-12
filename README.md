@@ -107,7 +107,6 @@ _______________________________________
 
 <img width="580" height="631" alt="Không Có Tiêu Đề146_20260608015623" src="https://github.com/user-attachments/assets/e7da1cd1-0c0f-4e28-ad0e-513f78ea7ee2" />
 
-<img width="1088" height="2048" alt="Không Có Tiêu Đề204_20260719013931" src="https://github.com/user-attachments/assets/fe1d16e0-b0af-423a-82b4-1537f535c32c" />
 
 <img width="1614" height="1165" alt="Không Có Tiêu Đề261_Đã khôi phục2_20260831230915" src="https://github.com/user-attachments/assets/386b1d72-649f-469d-9f93-f2bd63880681" />
 
