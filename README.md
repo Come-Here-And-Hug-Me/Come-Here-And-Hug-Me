@@ -11,7 +11,13 @@ NOTE:
 - Real Name: Ruan Jing Yang 
 "Call close BFF & fam only!"
 
+-Sex:Genderfluid
+
+ "He/She/They/Them"
+
 - Call me: Tenku / Any
+
+- Bday:13/4 <3
 
 - Y/o: 17 No Dms if u're <14 
 "Under, rare exceptions for cool ppl"
@@ -82,7 +88,8 @@ _______________________________________
 
 •
 
-<img width="1689" height="2048" alt="Không Có Tiêu Đề316_20261202153758" src="https://github.com/user-attachments/assets/6c3f3814-a2ea-4349-85e1-6b9473936f18" />
+<img width="1182" height="2016" alt="Không Có Tiêu Đề26" src="https://github.com/user-attachments/assets/d22e290e-d8a8-4a9e-8dc8-d7f87837b751" />
+
 
 
 • Some of my art:
